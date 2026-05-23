@@ -1,0 +1,133 @@
+/* ── Root / Body ── */
+.root {
+    -fx-background-color: #0d1117;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ── TableView ── */
+.table-view {
+    -fx-background-color: #0d1117;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #21262d;
+    -fx-border-width: 1;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #161b22;
+    -fx-background-radius: 10 10 0 0;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent #21262d transparent transparent;
+    -fx-border-width: 0 1 0 0;
+    -fx-size: 38;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #8b949e;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 8 0 8;
+    -fx-alignment: CENTER_LEFT;
+    -fx-text-overrun: ELLIPSIS;
+}
+
+.table-view .table-row-cell {
+    -fx-background-color: #0d1117;
+    -fx-border-color: transparent transparent #161b22 transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-cell-size: 40px;
+}
+
+.table-view .table-row-cell:odd {
+    -fx-background-color: #0d1117;
+}
+
+.table-view .table-row-cell:even {
+    -fx-background-color: #111720;
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: #1c2333;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #1f3a5f;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #e6edf3;
+    -fx-font-size: 13px;
+    -fx-padding: 0 10 0 10;
+    -fx-alignment: CENTER_LEFT;
+    -fx-border-color: transparent;
+}
+
+.table-view .table-row-cell:selected .table-cell {
+    -fx-text-fill: #cde4ff;
+}
+
+/* scrollbar inside table */
+.table-view .scroll-bar:vertical .thumb,
+.table-view .scroll-bar:horizontal .thumb {
+    -fx-background-color: #30363d;
+    -fx-background-radius: 4;
+}
+.table-view .scroll-bar .track-background,
+.table-view .scroll-bar .track {
+    -fx-background-color: transparent;
+}
+
+/* ── TextField focus glow ── */
+.text-field:focused,
+.password-field:focused {
+    -fx-border-color: #388bfd !important;
+}
+
+/* ── Pagination ── */
+.pagination .page-information { -fx-text-fill: #8b949e; -fx-font-size: 12px; }
+.pagination .left-arrow-button,
+.pagination .right-arrow-button {
+    -fx-background-color: #21262d;
+    -fx-background-radius: 6;
+}
+.pagination .left-arrow-button .left-arrow,
+.pagination .right-arrow-button .right-arrow {
+    -fx-background-color: #c9d1d9;
+}
+.pagination .number-button {
+    -fx-background-color: #21262d;
+    -fx-background-radius: 6;
+    -fx-text-fill: #c9d1d9;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+}
+.pagination .number-button:selected {
+    -fx-background-color: #1f6feb;
+    -fx-text-fill: #ffffff;
+}
+
+/* ── Alert dialogs ── */
+.dialog-pane {
+    -fx-background-color: #161b22;
+    -fx-border-color: #30363d;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+}
+.dialog-pane .content { -fx-text-fill: #e6edf3; -fx-font-family: "Segoe UI"; }
+.dialog-pane .header-panel { -fx-background-color: #1c2333; }
+.dialog-pane .button-bar .button {
+    -fx-background-color: #21262d;
+    -fx-text-fill: #c9d1d9;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-font-family: "Segoe UI";
+}
+
+/* ── Separator ── */
+.separator .line {
+    -fx-border-color: #21262d;
+}
